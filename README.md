@@ -17,7 +17,7 @@ A responsive feature section displaying four cards with different functionalitie
 
 ## 🔗 Live Demo
 
-- Live URL
+- [Live URL](https://iibrahimx.github.io/iotb-four-card-feature-section/)
 
 ---
 
@@ -47,12 +47,3 @@ To run this project locally:
 **Desktop View**
 
 ![Desktop View](./screenshots/desktop-view.png)
-
----
-
-## 📚 What I Learned
-
-- How to use Tailwind’s utility classes for faster styling
-- Managing responsive layouts using `flex` and breakpoints
-- Proper spacing using `gap`, `margin`, and `padding`
-- Structuring reusable card components
